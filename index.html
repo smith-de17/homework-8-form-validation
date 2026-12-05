@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Study group sign-up form by Destinie Smith — Homework 8: Form with Validation &amp; API Fetch.">
+  <title>Study Group Sign-Up | Destinie Smith</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <p class="site-name"><a href="index.html">Destinie Smith</a></p>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Sign-Up Form</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <h1>Study Group Sign-Up</h1>
+    <p>Sign up for a study group for one of my classes. Fill in every field — I'll get back to you by email to confirm a time.</p>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Sign-up form</h2>
+
+      <form id="signup-form" novalidate>
+        <fieldset>
+          <legend>Your details</legend>
+
+          <p>
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+            <span class="error" id="name-error" aria-live="polite"></span>
+          </p>
+
+          <p>
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+            <span class="error" id="email-error" aria-live="polite"></span>
+          </p>
+
+          <p>
+            <label for="course">Course *</label>
+            <select id="course" name="course" aria-describedby="course-error">
+              <option value="">Choose a course</option>
+              <option value="principles-of-management">Principles of Management (B)</option>
+              <option value="american-government">American Government (A)</option>
+              <option value="web-development">Web Development (B)</option>
+            </select>
+            <span class="error" id="course-error" aria-live="polite"></span>
+          </p>
+
+          <p>
+            <label for="meeting-day">Preferred meeting day *</label>
+            <select id="meeting-day" name="meeting-day" aria-describedby="meeting-day-error">
+              <option value="">Choose a day</option>
+              <option value="monday">Monday</option>
+              <option value="tuesday">Tuesday</option>
+              <option value="wednesday">Wednesday</option>
+              <option value="thursday">Thursday</option>
+              <option value="friday">Friday</option>
+            </select>
+            <span class="error" id="meeting-day-error" aria-live="polite"></span>
+          </p>
+
+          <p>
+            <label for="message">What do you want help with? *</label>
+            <textarea id="message" name="message" rows="4" aria-describedby="message-error"></textarea>
+            <span class="error" id="message-error" aria-live="polite"></span>
+          </p>
+        </fieldset>
+
+        <button type="submit">Sign me up</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="api-heading">
+      <h2 id="api-heading">Need a study break?</h2>
+      <p>Fetch a quick cat fact from a free public API.</p>
+      <button type="button" id="cat-fact-button">Get a cat fact</button>
+      <p id="api-result" role="status" aria-live="polite">No fact loaded yet.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Destinie Smith &middot; Homework 8: Form with Validation &amp; API Fetch</p>
+  </footer>
+</body>
+</html>
